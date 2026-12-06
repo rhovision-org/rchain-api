@@ -1,5 +1,7 @@
 # RChain-API
 
+> **Legacy:** this is a legacy app for the original Scala RChain node. It is not currently being developed by [rhovision](https://github.com/rhovision-org). Issues and pull requests here are not actively reviewed.
+
 An API for dApp frontends to communicate with the RChain blockchain.
 
 The [RChain Cooperative][1] is developing a decentralized, economically sustainable public compute infrastructure. Decentralized applications or "dApps" will run their business logic as smart contracts on the blockchain. Their user interfaces will be more traditional programs that interact with the blockchain as a backend. This separation allows dApp developers to create nice abstract interfaces, and allows end users to create their own sovereign interfaces should they choose to do so.
